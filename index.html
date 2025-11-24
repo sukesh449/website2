@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotorX • Premium Motorcycle Experience</title>
+
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2>MotorX</h2>
+    <nav>
+      <a href="#models">Models</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <video autoplay muted loop playsinline class="hero video">
+       <source src="https://www.pexels.com/download/video/5198907/" type="video/mp4">
+
+    </video>
+       <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Unleash The Machine</h1>
+      <p>Where Power Meets Precision • Ride Beyond Limits</p>
+      <button class="hero-btn">Explore Models</button>
+    </div>
+
+    <div class="scroll-indicator"></div>
+  </div>
+
+  <!-- NEW VIDEO SHOWCASE SECTION -->
+  <section class="video-showcase">
+  <video class="vs-video" autoplay muted loop playsinline>
+    <source src="https://www.pexels.com/download/video/5192797/" type="video/mp4">
+  </video>
+
+  <div class="vs-overlay"></div>
+
+  <div class="vs-text">
+    <h2>Experience Pure Power</h2>
+    <p>Feel the engine. Hear the roar. Own the road.Check safety</p>
+    <p>Full speeding experience</p>
+  </div>
+</section>
+
+
+
+  <!-- MODELS SECTION -->
+  <section id="models">
+    <h2 class="title">Our Motorcycles</h2>
+
+    <div class="models">
+      <div class="model-card">
+        <img src="data:image/jpeg;base64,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">
+        <h3>Phantom XR</h3>
+        <p>Built for extreme performance and control.</p>
+      </div>
+
+      <div class="model-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFChmQJQzyI7yr1WdLOIVEvOmX6Ptr2oaAxw&s">
+        <h3>Raptor 900</h3>
+        <p>Lightning acceleration with AI smart systems.</p>
+      </div>
+
+      <div class="model-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Z6MorjxSsQVhT-TFKbgqFXfPBy4lP4lVCw&s">
+        <h3>Viper Shadow</h3>
+        <p>Ultimate racing experience with precision tech.</p>
+      </div>
+      <div class="model-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxyjjglutwFbEXUANzK82lyn-HXB98_bL22A&s">
+        <h3>David Son</h3>
+        <p>Perfect mileage and safe riding.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CAROUSEL -->
+  <section id="gallery">
+    <h2 class="title">Bike Showcase</h2>
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8LvZRpQ-ctUFT7g4nlAwDYpjQJmbCQicwlw&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuy_fKWhrKwkMv0IhCkFf-7Mn6YkV43NZtYg&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BLv5NDxp3KtEdQceSyh004HRKmH_uB8jDA&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb_81gpX5tULW4wZ5YHGw4Gk8IQio54JJtWA&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-m6obEWqMPRonROmS8P7DwAep-yCvM3iuDA&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8LvZRpQ-ctUFT7g4nlAwDYpjQJmbCQicwlw&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuy_fKWhrKwkMv0IhCkFf-7Mn6YkV43NZtYg&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2BLv5NDxp3KtEdQceSyh004HRKmH_uB8jDA&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb_81gpX5tULW4wZ5YHGw4Gk8IQio54JJtWA&s">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-m6obEWqMPRonROmS8P7DwAep-yCvM3iuDA&s">
+      
+    </div>
+    </div>
+  </section>
+
+
+  <!-- FEATURES -->
+  <!-- FEATURES -->
+<section id="features">
+  <h2 class="title">Premium Features</h2>
+
+  <div class="features-grid">
+    <div class="feature">
+      <h3>AI Riding Assist</h3>
+      <p>Smart control and real-time safety alerts.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Turbo Engine</h3>
+      <p>Unmatched speed with next-gen cooling system.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Carbon Fiber Build</h3>
+      <p>Lightweight, strong, and race-ready.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Digital HUD Display</h3>
+      <p>High-contrast, futuristic smart dashboard.</p>
+    </div>
+  </div>
+</section>
+
+
+  
+
+  
+
+<!-- PREMIUM ADD‑ONS -->
+
+<!-- BIKE SPECIFICATIONS SECTION -->
+<section class="specs-section-premium">
+
+    <h2 class="specs-title">Bike Specifications</h2>
+
+    <div class="specs-grid-premium">
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-speed-fill"></i></div>
+            <h4>Engine</h4>
+            <h2>999 cc</h2>
+            <p>Liquid-Cooled • DOHC</p>
+        </div>
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-flashlight-fill"></i></div>
+            <h4>Max Power</h4>
+            <h2>203 HP</h2>
+            <p>Peak @ 13,500 RPM</p>
+        </div>
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-timer-flash-fill"></i></div>
+            <h4>0–100 km/h</h4>
+            <h2>2.6 s</h2>
+            <p>Quarter-mile tuned</p>
+        </div>
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-signal-wifi-fill"></i></div>
+            <h4>Top Speed</h4>
+            <h2>315 km/h</h2>
+            <p>Aerodynamic optimized</p>
+        </div>
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-bar-chart-2-fill"></i></div>
+            <h4>Torque</h4>
+            <h2>112 Nm</h2>
+            <p>Peak @ 10,000 RPM</p>
+        </div>
+
+        <div class="spec-card-premium">
+            <div class="spec-icon"><i class="ri-leaf-fill"></i></div>
+            <h4>Mileage</h4>
+            <h2>18 km/l</h2>
+            <p>Real-world mixed cycle</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ICON CDN -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+
+<!-- COLOR SELECTOR SECTION -->
+<section class="color-section">
+  <h2 class="title">Choose Your Colour On Bike</h2>
+  <div class="color-options">
+    <div class="color-box" style="background:#ff2e2e"></div>
+    <div class="color-box" style="background:#1e90ff"></div>
+    <div class="color-box" style="background:#00ff9d"></div>
+    <div class="color-box" style="background:#ffdd33"></div>
+  </div>
+  <p class="color-note">Tap a colour to preview your ride.</p>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="reviews-section">
+  <h2 class="title">Rider Reviews</h2>
+  <div class="reviews-grid">
+    <div class="review">
+      <p>“Fast, stable, and stunning. Best riding experience ever.”</p>
+      <h4>— Aditya Rao</h4>
+    </div>
+    <div class="review">
+      <p>“The engine roar gives me goosebumps every ride.”</p>
+      <h4>— Priya N</h4>
+    </div>
+    <div class="review">
+      <p>“AI assist + quick acceleration = Perfect superbike.”</p>
+      <h4>— Karan Mehta</h4>
+    </div>
+  </div>
+</section>
+
+<!-- EMI CALCULATOR SECTION -->
+<!-- EMI CALCULATOR SECTION -->
+<section class="emi-section">
+  <h2 class="title emi-title">Easy EMI Options</h2>
+  <p class="emi-sub">Starting at just ₹8,999/month*</p>
+
+  <div class="emi-box upgraded-emi">
+    <p>• 0% Down Payment </p>
+    <p>• 0% Processing Fee</p>
+    <p>• 3–48 Month Tenure</p>
+  </div>
+</section>
+
+
+
+
+  
+
+  <!-- Premium Footer Section -->
+  <footer class="premium-footer">
+    <div class="footer-container">
+
+      <div class="footer-col brand">
+        <h2 class="footer-logo">MotoX</h2>
+        <p>Engineering power and precision for the next generation of riders. Welcome to the future of motorcycling.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          
+          <li>Models</li>
+          <li>Services</li>
+          <li>Gallery</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Top Models</h3>
+        <ul>
+          <li>Raven X500 HyperRide</li>
+          <li>Falcon GT Sport</li>
+          <li>Viper Street 300</li>
+          <li>NightWolf 900 RR</li>
+        </ul>
+        <button class="view-btn">View All Models</button>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Get in Touch</h3>
+        <p>📍 MotoX Industries, Bengaluru, India</p>
+        <p>✉ support@motox.com</p>
+        <p>📞 +91 99887 66554</p>
+      </div>
+
+    </div>
+
+   
+    <p class="footer-bottom">MotoX acknowledges the passion and spirit of riders worldwide. Ride safe, ride powerful.</p>
+    <footer>© 2025 MotorX • All Rights Reserved</footer>
+  </footer>
+
+
+</body>
+</html>
